@@ -1,1 +1,1 @@
-# CommBank Goal Tracker
+Frontend project completed as part of the Commonwealth Bank Software Engineering Job Simulation on Forage, using React, TypeScript, JavaScript, and REST APIs. Worked on frontend functionality, API integration, component development, and application debugging.
